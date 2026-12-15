@@ -8,34 +8,45 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <script>
+    (function () {
+      var t = null;
+      try { t = localStorage.getItem('theme'); } catch (e) {}
+      if (t !== 'light' && t !== 'dark') t = matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.dataset.theme = t;
+    })();
+  </script>
+  <script src="js/theme.js" defer></script>
   <link rel="stylesheet" href="css/styles.css">
+  <script src="js/i18n.js" defer></script>
 </head>
 <body>
 <div class="layout">
 
   <!-- sidebar -->
-  <aside class="side" aria-label="Profile and sections">
+  <aside class="side" aria-label="Profile and sections" data-i18n-aria="aria.profile-and-sections">
     <div class="side-inner">
       <div class="ph side-photo">Your photo</div>
       <div class="side-id">
         <h1 class="side-name">Felipe Jorquera Díaz</h1>
-        <p class="side-bio">AI engineer building the generative AI agents behind Banco Falabella's WhatsApp and in-app chat in four countries. Santiago, Chile.</p>
+        <p class="side-bio" data-i18n="side.bio">AI engineer building the generative AI agents behind Banco Falabella's WhatsApp and in-app chat in four countries. Santiago, Chile.</p>
         <div class="side-contact">
           <a href="https://www.linkedin.com/in/felipe-jorquera-diaz/">LinkedIn</a>
           <span>felipejorqueradiaz@gmail.com</span>
         </div>
       </div>
-      <nav class="side-nav" aria-label="Sections">
-        <a href="#summary">Summary</a>
-        <a href="#experience">Experience</a>
-        <a href="#project">Featured project</a>
-        <a href="#awards">Awards</a>
-        <a href="#education">Education</a>
-        <a href="#skills">Skills</a>
+      <nav class="side-nav" aria-label="Sections" data-i18n-aria="aria.sections">
+        <a href="#summary" data-i18n="nav.summary">Summary</a>
+        <a href="#experience" data-i18n="nav.experience">Experience</a>
+        <a href="#project" data-i18n="nav.project">Featured project</a>
+        <a href="#awards" data-i18n="nav.awards">Awards</a>
+        <a href="#education" data-i18n="nav.education">Education</a>
+        <a href="#skills" data-i18n="nav.skills">Skills</a>
       </nav>
       <div class="side-actions">
-        <span class="lang"><span class="is-active">EN</span><span>ES</span></span>
-        <a href="#top">Download CV (PDF)</a>
+        <div class="lang" role="group" aria-label="Language" data-i18n-aria="aria.language"><button type="button" data-lang="en" aria-pressed="true">EN</button><button type="button" data-lang="es" aria-pressed="false">ES</button></div>
+        <div class="theme" role="group" aria-label="Theme" data-i18n-aria="aria.theme"><button type="button" data-theme-set="light" aria-pressed="true" aria-label="Light mode" data-i18n-aria="aria.light"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="4"/><path d="M12 2v2M12 20v2M4.93 4.93l1.41 1.41M17.66 17.66l1.41 1.41M2 12h2M20 12h2M4.93 19.07l1.41-1.41M17.66 6.34l1.41-1.41"/></svg></button><button type="button" data-theme-set="dark" aria-pressed="false" aria-label="Dark mode" data-i18n-aria="aria.dark"><svg aria-hidden="true" width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/></svg></button></div>
+        <a href="#top" data-i18n="side.download">Download CV (PDF)</a>
       </div>
     </div>
   </aside>
@@ -44,29 +55,29 @@
 
     <!-- summary -->
     <section id="summary" class="section section--first">
-      <h2 class="section-title">Summary</h2>
-      <p class="lead">AI engineer who designs multi-agent systems with LangGraph, RAG, tool calling and guardrails, ships them as FastAPI services on Google Cloud Run, and decides what goes to production with golden-set benchmarks, tracing and alerting. Earlier, as GenAI Project Leader and Product Owner at Entel, I turned business problems into AI projects and presented results to C-level executives. MSc in Data Science, University of Chile.</p>
+      <h2 class="section-title" data-i18n="title.summary">Summary</h2>
+      <p class="lead" data-i18n="summary.lead">AI engineer who designs multi-agent systems with LangGraph, RAG, tool calling and guardrails, ships them as FastAPI services on Google Cloud Run, and decides what goes to production with golden-set benchmarks, tracing and alerting. Earlier, as GenAI Project Leader and Product Owner at Entel, I turned business problems into AI projects and presented results to C-level executives. MSc in Data Science, University of Chile.</p>
     </section>
 
     <!-- experience -->
     <section id="experience" class="section">
-      <h2 class="section-title">Experience</h2>
+      <h2 class="section-title" data-i18n="title.experience">Experience</h2>
       <div class="jobs">
 
         <article class="job">
           <img class="bg-img" src="assets/img/experience/falabella.jpg" alt="" loading="lazy">
           <div class="job-spacer" aria-hidden="true"></div>
           <div class="job-card" style="--brand:#3E8E3A">
-            <div class="job-head"><h3 class="job-company">Falabella</h3><span class="job-years">2025 → present</span></div>
+            <div class="job-head"><h3 class="job-company">Falabella</h3><span class="job-years" data-i18n="fal.years">2025 → present</span></div>
             <div class="job-org">Falabella Hub Digital (Banco Falabella), Santiago</div>
             <div class="role">
-              <div class="role-title">AI Specialist, Generative AI Agents</div>
-              <div class="role-dates">Oct 2025 → present</div>
+              <div class="role-title" data-i18n="fal.role">AI Specialist, Generative AI Agents</div>
+              <div class="role-dates" data-i18n="fal.dates">Oct 2025 → present</div>
               <ul>
-                <li>Routing agent live for <b>100% of customers</b> in four countries, <b>84% accuracy</b> on a 5,000-utterance golden set.</li>
-                <li>Account-statement assistant: <b>NPS 85</b>, <b>87%</b> resolved without a human, p90 from <b>2 min to 40 s</b>.</li>
-                <li>Agents ship as FastAPI services on Cloud Run with tests and CI/CD. Other agents average <b>NPS +65</b> at 100K+ conversations per month.</li>
-                <li>ML models for Falabella Seguros Peru: <b>+10% contactability</b>, <b>+4% sales</b>.</li>
+                <li data-i18n="fal.b1">Routing agent live for <b>100% of customers</b> in four countries, <b>84% accuracy</b> on a 5,000-utterance golden set.</li>
+                <li data-i18n="fal.b2">Account-statement assistant: <b>NPS 85</b>, <b>87%</b> resolved without a human, p90 from <b>2 min to 40 s</b>.</li>
+                <li data-i18n="fal.b3">Agents ship as FastAPI services on Cloud Run with tests and CI/CD. Other agents average <b>NPS +65</b> at 100K+ conversations per month.</li>
+                <li data-i18n="fal.b4">ML models for Falabella Seguros Peru: <b>+10% contactability</b>, <b>+4% sales</b>.</li>
               </ul>
             </div>
           </div>
@@ -79,19 +90,19 @@
             <div class="job-head"><h3 class="job-company">Entel</h3><span class="job-years">2022 → 2025</span></div>
             <div class="job-org">Entel Empresas (B2B), Santiago</div>
             <div class="role">
-              <div class="role-title">Senior Data Scientist</div>
-              <div class="role-dates">Dec 2022 → Aug 2024</div>
-              <p>Built <b>five ML models</b> in Python and AWS Athena. Top Entel 2024–2025.</p>
+              <div class="role-title" data-i18n="ent.r1.title">Senior Data Scientist</div>
+              <div class="role-dates" data-i18n="ent.r1.dates">Dec 2022 → Aug 2024</div>
+              <p data-i18n="ent.r1.text">Built <b>five ML models</b> in Python and AWS Athena. Top Entel 2024–2025.</p>
             </div>
             <div class="role">
-              <div class="role-title">GenAI Project Leader <span class="tag">Promotion</span></div>
-              <div class="role-dates">Sep 2024 → Apr 2025</div>
-              <p>Led AI call analytics over <b>100,000+ interactions per month</b>, wrote the prompts and presented to C-level executives.</p>
+              <div class="role-title" data-i18n="ent.r2.title">GenAI Project Leader <span class="tag">Promotion</span></div>
+              <div class="role-dates" data-i18n="ent.r2.dates">Sep 2024 → Apr 2025</div>
+              <p data-i18n="ent.r2.text">Led AI call analytics over <b>100,000+ interactions per month</b>, wrote the prompts and presented to C-level executives.</p>
             </div>
             <div class="role">
-              <div class="role-title">Product Owner <span class="tag">Promotion</span></div>
-              <div class="role-dates">Apr → Sep 2025</div>
-              <p>Led the chatbot and WhatsApp development cell, from backlog and user stories to the improvement loop.</p>
+              <div class="role-title" data-i18n="ent.r3.title">Product Owner <span class="tag">Promotion</span></div>
+              <div class="role-dates" data-i18n="ent.r3.dates">Apr → Sep 2025</div>
+              <p data-i18n="ent.r3.text">Led the chatbot and WhatsApp development cell, from backlog and user stories to the improvement loop.</p>
             </div>
           </div>
         </article>
@@ -103,9 +114,9 @@
             <div class="job-head"><h3 class="job-company">Itaú</h3><span class="job-years">2021 → 2022</span></div>
             <div class="job-org">Banco Itaú Chile, Santiago</div>
             <div class="role">
-              <div class="role-title">Business Analyst, Data Science Intern</div>
-              <div class="role-dates">Dec 2021 → Nov 2022</div>
-              <p>Automated KPI delivery with SQL and Excel, and maintained and recalibrated Python models already in production.</p>
+              <div class="role-title" data-i18n="itau.title">Business Analyst, Data Science Intern</div>
+              <div class="role-dates" data-i18n="itau.dates">Dec 2021 → Nov 2022</div>
+              <p data-i18n="itau.text">Automated KPI delivery with SQL and Excel, and maintained and recalibrated Python models already in production.</p>
             </div>
           </div>
         </article>
@@ -116,24 +127,24 @@
     <!-- featured project -->
     <section id="project" class="project" aria-labelledby="project-heading">
       <div class="section">
-        <h2 id="project-heading" class="section-title">Featured project</h2>
+        <h2 id="project-heading" class="section-title" data-i18n="title.project">Featured project</h2>
       </div>
       <div class="project-stage">
         <img class="bg-img bg-img--center" src="assets/img/project/river.jpg" alt="" loading="lazy">
         <div class="project-card">
           <div class="project-body">
-            <div class="project-kicker">EY AI &amp; Data Challenge 2026 · 1st place worldwide</div>
-            <h3 class="project-title">Reading the River</h3>
-            <p>Estimating three river water-quality parameters in South Africa: total alkalinity, electrical conductivity and dissolved reactive phosphorus. Team TrAIned Different, with Rodrigo Jorquera Díaz. 55,000+ participants from 100+ countries; presented at Snowflake Summit 2026.</p>
-            <p>River water quality is a memory of what happened upstream days before. Satellite and climate features alone scored 0.34. Adding lagged chemistry from each station took the score to 0.8109, with an XGBoost, LightGBM and CatBoost ensemble, station-grouped validation and SHAP explanations.</p>
-            <p class="project-note">Phosphorus is the hardest target, because extreme-rainfall events are rare in the training data. We state this as a limitation.</p>
+            <div class="project-kicker" data-i18n="proj.kicker">EY AI &amp; Data Challenge 2026 · 1st place worldwide</div>
+            <h3 class="project-title" data-i18n="proj.title">Reading the River</h3>
+            <p data-i18n="proj.p1">Estimating three river water-quality parameters in South Africa: total alkalinity, electrical conductivity and dissolved reactive phosphorus. Team TrAIned Different, with Rodrigo Jorquera Díaz. 55,000+ participants from 100+ countries; presented at Snowflake Summit 2026.</p>
+            <p data-i18n="proj.p2">River water quality is a memory of what happened upstream days before. Satellite and climate features alone scored 0.34. Adding lagged chemistry from each station took the score to 0.8109, with an XGBoost, LightGBM and CatBoost ensemble, station-grouped validation and SHAP explanations.</p>
+            <p class="project-note" data-i18n="proj.note">Phosphorus is the hardest target, because extreme-rainfall events are rare in the training data. We state this as a limitation.</p>
           </div>
-          <ul class="col" aria-label="Project photos">
-            <li class="col-i" tabindex="0"><div class="col-ph"><div class="ph">Photo 1</div></div><p class="col-cap">[Short description of photo 1]</p></li>
-            <li class="col-i" tabindex="0"><div class="col-ph"><div class="ph">Photo 2</div></div><p class="col-cap">[Short description of photo 2]</p></li>
-            <li class="col-i" tabindex="0"><div class="col-ph"><div class="ph">Photo 3</div></div><p class="col-cap">[Short description of photo 3]</p></li>
-            <li class="col-i" tabindex="0"><div class="col-ph"><div class="ph">Photo 4</div></div><p class="col-cap">[Short description of photo 4]</p></li>
-            <li class="col-i" tabindex="0"><div class="col-ph"><div class="ph">Photo 5</div></div><p class="col-cap">[Short description of photo 5]</p></li>
+          <ul class="col" aria-label="Project photos" data-i18n-aria="aria.project-photos">
+            <li class="col-i" tabindex="0"><div class="col-ph"><div class="ph">Photo 1</div></div><p class="col-cap" data-i18n="proj.cap1">[Short description of photo 1]</p></li>
+            <li class="col-i" tabindex="0"><div class="col-ph"><div class="ph">Photo 2</div></div><p class="col-cap" data-i18n="proj.cap2">[Short description of photo 2]</p></li>
+            <li class="col-i" tabindex="0"><div class="col-ph"><div class="ph">Photo 3</div></div><p class="col-cap" data-i18n="proj.cap3">[Short description of photo 3]</p></li>
+            <li class="col-i" tabindex="0"><div class="col-ph"><div class="ph">Photo 4</div></div><p class="col-cap" data-i18n="proj.cap4">[Short description of photo 4]</p></li>
+            <li class="col-i" tabindex="0"><div class="col-ph"><div class="ph">Photo 5</div></div><p class="col-cap" data-i18n="proj.cap5">[Short description of photo 5]</p></li>
           </ul>
         </div>
       </div>
@@ -141,24 +152,24 @@
 
     <!-- awards -->
     <section id="awards" class="section section--awards">
-      <h2 class="section-title">Awards</h2>
-      <div class="aw" role="region" aria-label="Awards carousel">
-        <input class="aw-r" type="radio" name="awards" id="aw1" checked aria-label="Award 1">
-        <input class="aw-r" type="radio" name="awards" id="aw2" aria-label="Award 2">
-        <input class="aw-r" type="radio" name="awards" id="aw3" aria-label="Award 3">
-        <input class="aw-r" type="radio" name="awards" id="aw4" aria-label="Award 4">
-        <input class="aw-r" type="radio" name="awards" id="aw5" aria-label="Award 5">
-        <input class="aw-r" type="radio" name="awards" id="aw6" aria-label="Award 6">
+      <h2 class="section-title" data-i18n="title.awards">Awards</h2>
+      <div class="aw" role="region" aria-label="Awards carousel" data-i18n-aria="aria.awards-carousel">
+        <input class="aw-r" type="radio" name="awards" id="aw1" checked aria-label="Award 1" data-i18n-aria="aria.award-1">
+        <input class="aw-r" type="radio" name="awards" id="aw2" aria-label="Award 2" data-i18n-aria="aria.award-2">
+        <input class="aw-r" type="radio" name="awards" id="aw3" aria-label="Award 3" data-i18n-aria="aria.award-3">
+        <input class="aw-r" type="radio" name="awards" id="aw4" aria-label="Award 4" data-i18n-aria="aria.award-4">
+        <input class="aw-r" type="radio" name="awards" id="aw5" aria-label="Award 5" data-i18n-aria="aria.award-5">
+        <input class="aw-r" type="radio" name="awards" id="aw6" aria-label="Award 6" data-i18n-aria="aria.award-6">
         <div class="aw-view">
-          <ul class="aw-track" aria-label="Awards">
+          <ul class="aw-track" aria-label="Awards" data-i18n-aria="aria.awards">
             <li class="aw-c">
               <div class="ph">EY Challenge photo</div>
               <div class="aw-body">
                 <span class="aw-year">2026</span>
                 <h3 class="aw-title">EY AI &amp; Data Challenge</h3>
-                <p class="aw-sub">1st place worldwide</p>
-                <p class="aw-more">Team TrAIned Different, with Rodrigo Jorquera Díaz. 55,000+ participants from 100+ countries; presented at Snowflake Summit 2026.</p>
-                <a class="aw-link" href="https://www.linkedin.com/in/felipe-jorquera-diaz/">View on LinkedIn</a>
+                <p class="aw-sub" data-i18n="aw.ey.sub">1st place worldwide</p>
+                <p class="aw-more" data-i18n="aw.ey.more">Team TrAIned Different, with Rodrigo Jorquera Díaz. 55,000+ participants from 100+ countries; presented at Snowflake Summit 2026.</p>
+                <a class="aw-link" href="https://www.linkedin.com/in/felipe-jorquera-diaz/" data-i18n="aw.link">View on LinkedIn</a>
               </div>
             </li>
             <li class="aw-c">
@@ -166,8 +177,8 @@
               <div class="aw-body">
                 <span class="aw-year">2025</span>
                 <h3 class="aw-title">AWS All Builders Welcome Grant</h3>
-                <p class="aw-more">[One line on what the grant covered]</p>
-                <a class="aw-link" href="https://www.linkedin.com/in/felipe-jorquera-diaz/">View on LinkedIn</a>
+                <p class="aw-more" data-i18n="aw.aws.more">[One line on what the grant covered]</p>
+                <a class="aw-link" href="https://www.linkedin.com/in/felipe-jorquera-diaz/" data-i18n="aw.link">View on LinkedIn</a>
               </div>
             </li>
             <li class="aw-c">
@@ -175,8 +186,8 @@
               <div class="aw-body">
                 <span class="aw-year">2024–2025</span>
                 <h3 class="aw-title">Top Entel</h3>
-                <p class="aw-more">[One line on why you were recognized]</p>
-                <a class="aw-link" href="https://www.linkedin.com/in/felipe-jorquera-diaz/">View on LinkedIn</a>
+                <p class="aw-more" data-i18n="aw.entel.more">[One line on why you were recognized]</p>
+                <a class="aw-link" href="https://www.linkedin.com/in/felipe-jorquera-diaz/" data-i18n="aw.link">View on LinkedIn</a>
               </div>
             </li>
             <li class="aw-c">
@@ -184,9 +195,9 @@
               <div class="aw-body">
                 <span class="aw-year">2022</span>
                 <h3 class="aw-title">Bain &amp; Company Strategic Challenge South America</h3>
-                <p class="aw-sub">Finalist</p>
-                <p class="aw-more">[One line on the case and your team]</p>
-                <a class="aw-link" href="https://www.linkedin.com/in/felipe-jorquera-diaz/">View on LinkedIn</a>
+                <p class="aw-sub" data-i18n="aw.bain.sub">Finalist</p>
+                <p class="aw-more" data-i18n="aw.bain.more">[One line on the case and your team]</p>
+                <a class="aw-link" href="https://www.linkedin.com/in/felipe-jorquera-diaz/" data-i18n="aw.link">View on LinkedIn</a>
               </div>
             </li>
             <li class="aw-c">
@@ -194,53 +205,53 @@
               <div class="aw-body">
                 <span class="aw-year">2021</span>
                 <h3 class="aw-title">Batalla de Datos, Banco Itaú Chile</h3>
-                <p class="aw-sub">1st place</p>
-                <p class="aw-more">[One line on the challenge and your solution]</p>
-                <a class="aw-link" href="https://www.linkedin.com/in/felipe-jorquera-diaz/">View on LinkedIn</a>
+                <p class="aw-sub" data-i18n="aw.itau.sub">1st place</p>
+                <p class="aw-more" data-i18n="aw.itau.more">[One line on the challenge and your solution]</p>
+                <a class="aw-link" href="https://www.linkedin.com/in/felipe-jorquera-diaz/" data-i18n="aw.link">View on LinkedIn</a>
               </div>
             </li>
             <li class="aw-c">
               <div class="ph">Outstanding Student photo</div>
               <div class="aw-body">
                 <span class="aw-year">2019–2021</span>
-                <h3 class="aw-title">Outstanding Student</h3>
-                <p class="aw-sub">Industrial Civil Engineering</p>
-                <p class="aw-more">University of Chile.</p>
-                <a class="aw-link" href="https://www.linkedin.com/in/felipe-jorquera-diaz/">View on LinkedIn</a>
+                <h3 class="aw-title" data-i18n="aw.uch.title">Outstanding Student</h3>
+                <p class="aw-sub" data-i18n="aw.uch.sub">Industrial Civil Engineering</p>
+                <p class="aw-more" data-i18n="aw.uch.more">University of Chile.</p>
+                <a class="aw-link" href="https://www.linkedin.com/in/felipe-jorquera-diaz/" data-i18n="aw.link">View on LinkedIn</a>
               </div>
             </li>
           </ul>
         </div>
-        <div class="aw-n aw-n1"><label class="aw-btn" for="aw6" aria-label="Previous award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></label><label class="aw-btn" for="aw2" aria-label="Next award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></label></div>
-        <div class="aw-n aw-n2"><label class="aw-btn" for="aw1" aria-label="Previous award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></label><label class="aw-btn" for="aw3" aria-label="Next award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></label></div>
-        <div class="aw-n aw-n3"><label class="aw-btn" for="aw2" aria-label="Previous award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></label><label class="aw-btn" for="aw4" aria-label="Next award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></label></div>
-        <div class="aw-n aw-n4"><label class="aw-btn" for="aw3" aria-label="Previous award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></label><label class="aw-btn" for="aw5" aria-label="Next award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></label></div>
-        <div class="aw-n aw-n5"><label class="aw-btn" for="aw4" aria-label="Previous award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></label><label class="aw-btn" for="aw6" aria-label="Next award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></label></div>
-        <div class="aw-n aw-n6"><label class="aw-btn" for="aw5" aria-label="Previous award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></label><label class="aw-btn" for="aw1" aria-label="Next award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></label></div>
+        <div class="aw-n aw-n1"><label class="aw-btn" for="aw6" aria-label="Previous award" data-i18n-aria="aria.previous-award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></label><label class="aw-btn" for="aw2" aria-label="Next award" data-i18n-aria="aria.next-award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></label></div>
+        <div class="aw-n aw-n2"><label class="aw-btn" for="aw1" aria-label="Previous award" data-i18n-aria="aria.previous-award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></label><label class="aw-btn" for="aw3" aria-label="Next award" data-i18n-aria="aria.next-award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></label></div>
+        <div class="aw-n aw-n3"><label class="aw-btn" for="aw2" aria-label="Previous award" data-i18n-aria="aria.previous-award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></label><label class="aw-btn" for="aw4" aria-label="Next award" data-i18n-aria="aria.next-award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></label></div>
+        <div class="aw-n aw-n4"><label class="aw-btn" for="aw3" aria-label="Previous award" data-i18n-aria="aria.previous-award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></label><label class="aw-btn" for="aw5" aria-label="Next award" data-i18n-aria="aria.next-award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></label></div>
+        <div class="aw-n aw-n5"><label class="aw-btn" for="aw4" aria-label="Previous award" data-i18n-aria="aria.previous-award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></label><label class="aw-btn" for="aw6" aria-label="Next award" data-i18n-aria="aria.next-award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></label></div>
+        <div class="aw-n aw-n6"><label class="aw-btn" for="aw5" aria-label="Previous award" data-i18n-aria="aria.previous-award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></label><label class="aw-btn" for="aw1" aria-label="Next award" data-i18n-aria="aria.next-award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></label></div>
       </div>
     </section>
 
     <!-- education -->
     <section id="education" class="section">
-      <h2 class="section-title">Education</h2>
+      <h2 class="section-title" data-i18n="title.education">Education</h2>
       <ul class="edu">
-        <li><b>Master of Data Science</b>, University of Chile, 2023–2025, highest distinction. Thesis: predictive maintenance of transmission equipment at telecom antenna sites.</li>
-        <li><b>Industrial Civil Engineering</b>, University of Chile, 2017–2022, highest distinction.</li>
-        <li>Artificial Intelligence and Customer Experience, Universidad Adolfo Ibáñez, May 2025.</li>
-        <li>McKinsey Forward Program, June 2025.</li>
+        <li data-i18n="edu.1"><b>Master of Data Science</b>, University of Chile, 2023–2025, highest distinction. Thesis: predictive maintenance of transmission equipment at telecom antenna sites.</li>
+        <li data-i18n="edu.2"><b>Industrial Civil Engineering</b>, University of Chile, 2017–2022, highest distinction.</li>
+        <li data-i18n="edu.3">Artificial Intelligence and Customer Experience, Universidad Adolfo Ibáñez, May 2025.</li>
+        <li data-i18n="edu.4">McKinsey Forward Program, June 2025.</li>
       </ul>
     </section>
 
     <!-- skills -->
     <section id="skills" class="section section--last">
-      <h2 class="section-title">Skills</h2>
+      <h2 class="section-title" data-i18n="title.skills">Skills</h2>
       <dl class="skills">
-        <div><dt>GenAI</dt><dd>LangGraph, LangChain, multi-agent systems, RAG, vector search, tool calling, guardrails, golden-set evaluation</dd></div>
-        <div><dt>Models</dt><dd>GPT on Azure AI Foundry, Vertex AI</dd></div>
-        <div><dt>Code</dt><dd>Python (FastAPI, async, testing), R, SQL</dd></div>
+        <div><dt>GenAI</dt><dd data-i18n="sk.genai">LangGraph, LangChain, multi-agent systems, RAG, vector search, tool calling, guardrails, golden-set evaluation</dd></div>
+        <div><dt data-i18n="sk.models">Models</dt><dd>GPT on Azure AI Foundry, Vertex AI</dd></div>
+        <div><dt data-i18n="sk.code">Code</dt><dd>Python (FastAPI, async, testing), R, SQL</dd></div>
         <div><dt>ML</dt><dd>XGBoost, LightGBM, CatBoost, scikit-learn, SHAP, Optuna</dd></div>
         <div><dt>Cloud</dt><dd>GCP (Cloud Run, Vertex AI, BigQuery, AlloyDB), Azure AI Foundry, AWS, Snowflake, Docker, CI/CD</dd></div>
-        <div><dt>Languages</dt><dd>Spanish (native), English (advanced)</dd></div>
+        <div><dt data-i18n="sk.lang">Languages</dt><dd data-i18n="sk.lang.dd">Spanish (native), English (advanced)</dd></div>
       </dl>
     </section>
 
