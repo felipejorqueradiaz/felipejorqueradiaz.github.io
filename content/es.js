@@ -6,12 +6,12 @@ window.CONTENT = window.CONTENT || {};
 window.CONTENT.es = {
 
   // ---- Browser tab title and search description ----
-  'meta.title': `Felipe Jorquera Díaz, CV digital`,
-  'meta.description': `Ingeniero de IA que construye agentes de IA generativa. Santiago, Chile.`,
+  'meta.title': `Felipe Jorquera Díaz · Ingeniero de IA, agentes de IA generativa`,
+  'meta.description': `Ingeniero de IA en Banco Falabella: agentes de IA generativa en WhatsApp y chat in-app en cuatro países. 1.er lugar mundial en el EY AI & Data Challenge 2026. Santiago, Chile.`,
 
   // ---- Sidebar ----
   'side.name': `Felipe Jorquera Díaz`,
-  'side.bio': `Ingeniero de IA que construye agentes de IA generativa detrás del WhatsApp y el chat in-app de Banco Falabella en cuatro países. Santiago, Chile.`,
+  'side.bio': `Construyo los agentes de IA generativa con los que hablan los clientes de Banco Falabella por WhatsApp y chat in-app, en cuatro países. Santiago, Chile.`,
   'side.email': `felipejorqueradiaz@gmail.com`,
   'side.download': `Descargar CV (PDF)`,
 
@@ -32,7 +32,7 @@ window.CONTENT.es = {
   'title.skills': `Habilidades`,
 
   // ---- Summary ----
-  'summary.lead': `Ingeniero de IA que diseña sistemas multiagente con LangGraph, RAG, tool calling y guardrails, los despliega como servicios FastAPI en Google Cloud Run y decide qué pasa a producción con benchmarks sobre golden sets, tracing y alertas. Antes, como GenAI Project Leader y Product Owner en Entel, convertí problemas de negocio en proyectos de IA y presenté resultados a ejecutivos C-level. Trabajo a diario con equipos de negocio e ingeniería en Chile, Perú, Colombia y México. Magíster en Ciencia de Datos, Universidad de Chile.`,
+  'summary.lead': `Ingeniero de IA. Diseño sistemas multiagente con LangGraph, RAG, tool calling y guardrails, los despliego como servicios FastAPI en Google Cloud Run y decido qué pasa a producción con benchmarks sobre golden sets, tracing y alertas. Antes, como GenAI Project Leader y Product Owner en Entel, convertí problemas de negocio en proyectos de IA y presenté resultados a ejecutivos C-level. Hoy trabajo con equipos de negocio e ingeniería en Chile, Perú, Colombia y México. Magíster en Ciencia de Datos, Universidad de Chile.`,
 
   // ---- Experience: Falabella ----
   'fal.company': `Falabella`,
@@ -40,11 +40,11 @@ window.CONTENT.es = {
   'fal.org': `Falabella Hub Digital (Banco Falabella), Santiago`,
   'fal.role': `Especialista en IA, Agentes de IA Generativa`,
   'fal.dates': `Oct 2025 → actualidad`,
-  'fal.b1': `Agente de enrutamiento activo para el <b>100% de los clientes</b> en cuatro países, con <b>+80% de precisión</b> sobre un golden set de 5.000 frases. Deriva cada conversación a flujos estáticos, automatizaciones u otros agentes de IA.`,
-  'fal.b1b': `Diseño del enrutador: validaciones de seguridad y detección de prompt injection en paralelo, un reescritor de consultas, RAG sobre un maestro de enrutamiento en AlloyDB y luego un LLM que decide la intención. Definí el contrato común para integrar agentes de IA en toda la compañía.`,
-  'fal.b2': `Asistente de estados de cuenta en WhatsApp: sistema multiagente con tool calling sobre APIs de estado de cuenta y transacciones, y tres fuentes RAG. <b>NPS 85</b>, <b>87%</b> resuelto sin intervención humana, p90 de <b>2 min a 40 s</b>.`,
-  'fal.b3': `Los agentes se despliegan como servicios FastAPI en Cloud Run con tests y CI/CD. Los demás agentes promedian <b>NPS +65</b> con más de 100K conversaciones al mes.`,
-  'fal.b3b': `Elijo modelos y prompts con benchmarks sobre golden sets, reales entregados por el negocio y sintéticos generados con LLMs, comparando costo, latencia y precisión.`,
+  'fal.b1': `Agente de enrutamiento activo para el <b>100% de los clientes</b> en cuatro países, con <b>+80% de precisión</b> sobre un golden set de 5.000 frases. Cada conversación se deriva a flujos estáticos, automatizaciones u otros agentes de IA.`,
+  'fal.b1b': `Diseñé el enrutador: validaciones de seguridad y detección de prompt injection en paralelo, un reescritor de consultas, RAG sobre un maestro de enrutamiento en AlloyDB y un LLM que decide la intención. Definí el contrato común para integrar agentes de IA en toda la compañía.`,
+  'fal.b2': `Asistente de estados de cuenta en WhatsApp: sistema multiagente con tool calling sobre las APIs de estado de cuenta y transacciones, y tres fuentes RAG. <b>NPS 85</b>, <b>87%</b> de las conversaciones resueltas sin intervención humana, p90 de <b>2 min a 40 s</b>.`,
+  'fal.b3': `Los agentes se despliegan como servicios FastAPI en Cloud Run, con tests y CI/CD. Los agentes conversacionales promedian <b>NPS +65</b> y superan las <b>100K conversaciones al mes</b>.`,
+  'fal.b3b': `Elijo modelos y prompts con benchmarks sobre golden sets, reales entregados por el negocio y sintéticos generados con LLMs, y comparo costo, latencia y precisión.`,
   'fal.b4': `Modelos de ML para Falabella Seguros Perú: <b>+10% de contactabilidad</b>, <b>+4% en ventas</b>.`,
 
   // ---- Experience: Entel ----
@@ -59,7 +59,7 @@ window.CONTENT.es = {
   'ent.r2.text': `Lideré la analítica de llamadas con IA sobre <b>más de 100.000 interacciones al mes</b>, combinando speech-to-text, ML tradicional y GenAI. Escribí los prompts, definí casos de uso, KPIs y roadmap, y presenté a ejecutivos C-level. Los hallazgos cambiaron KPIs comerciales y el diseño de customer journeys.`,
   'ent.r3.title': `Product Owner Canal WhatsApp B2B <span class="tag">Ascenso</span>`,
   'ent.r3.dates': `Abr → Sep 2025`,
-  'ent.r3.text': `Lideré la célula de desarrollo del chatbot y canal WhatsApp de Entel Empresas, desde el backlog y las historias de usuario hasta el ciclo de mejora, que rediseñé en torno a la experiencia de cliente y los datos.`,
+  'ent.r3.text': `Lideré la célula de desarrollo del chatbot y del canal WhatsApp de Entel Empresas: backlog, historias de usuario y puente entre negocio e ingeniería. Rediseñé el ciclo de mejora continua en torno a la experiencia de cliente y los datos.`,
 
   // ---- Experience: Itaú ----
   'itau.company': `Itaú`,
@@ -73,7 +73,7 @@ window.CONTENT.es = {
   'proj.kicker': `EY AI &amp; Data Challenge 2026 · 1.er lugar mundial`,
   'proj.title': `Leyendo el río`,
   'proj.p1': `Estimación de tres parámetros de calidad del agua de ríos en Sudáfrica: alcalinidad total, conductividad eléctrica y fósforo reactivo disuelto. Equipo TrAIned Different, junto a Rodrigo Jorquera Díaz. Más de 55.000 participantes de más de 100 países; presentado en Snowflake Summit 2026.`,
-  'proj.p2': `La calidad del agua de un río es una memoria de lo que ocurrió aguas arriba días antes. Solo con variables satelitales y climáticas el puntaje fue 0,34. Agregar la química rezagada de cada estación llevó el puntaje a 0,8109, con un ensamble de XGBoost, LightGBM y CatBoost, validación agrupada por estación y explicaciones SHAP.`,
+  'proj.p2': `La calidad del agua de un río es una memoria de lo que ocurrió aguas arriba días antes. Solo con variables satelitales y climáticas el puntaje fue 0,34. Al agregar la química rezagada de cada estación subió a 0,8109, con un ensamble de XGBoost, LightGBM y CatBoost, validación agrupada por estación y explicaciones SHAP.`,
   'proj.p3': `Resultados: R² de <b>0,885</b> en alcalinidad, <b>0,866</b> en conductividad y <b>0,612</b> en fósforo, desde una línea base de 0,3408. Construido con datos abiertos (registros in situ del gobierno, Landsat, TerraClimate, CHIRPS, SoilGrids y más) y Snowflake como feature store. Aplicado sobre pronósticos del clima, el mismo modelo estima condiciones futuras del río.`,
   'proj.note': `El fósforo es el objetivo más difícil, porque los eventos de lluvia extrema son escasos en los datos de entrenamiento. Lo declaramos como una limitación.`,
   'proj.cap1': `En el escenario de Snowflake Summit 2026 en San Francisco, presentando el proyecto.`,
@@ -86,7 +86,7 @@ window.CONTENT.es = {
   'aw.ey.year': `2026`,
   'aw.ey.title': `EY AI &amp; Data Challenge`,
   'aw.ey.sub': `1.er lugar mundial`,
-  'aw.ey.more': `Equipo TrAIned Different, junto a Rodrigo Jorquera Díaz. Más de 55.000 participantes de más de 100 países; presentado en Snowflake Summit 2026.`,
+  'aw.ey.more': `Estimación de la calidad del agua de ríos en Sudáfrica, con el equipo TrAIned Different. Primer lugar entre más de 55.000 participantes de más de 100 países.`,
   'aw.link': `Ver en LinkedIn`,
   'aw.aws.year': `2025`,
   'aw.aws.title': `AWS All Builders Welcome Grant`,
@@ -117,7 +117,7 @@ window.CONTENT.es = {
   'sk.genai.label': `GenAI`,
   'sk.genai.items': `LangGraph, LangChain, sistemas multiagente, RAG, búsqueda vectorial, tool calling, guardrails, evaluación con golden sets`,
   'sk.models.label': `Modelos`,
-  'sk.models.items': `GPT on Azure AI Foundry, Vertex AI`,
+  'sk.models.items': `GPT en Azure AI Foundry, Vertex AI`,
   'sk.code.label': `Código`,
   'sk.code.items': `Python (FastAPI, async, testing), R, SQL`,
   'sk.ml.label': `ML`,
@@ -147,4 +147,4 @@ window.CONTENT.es = {
   'aria.awards': `Premios`,
   'aria.previous-award': `Premio anterior`,
   'aria.next-award': `Premio siguiente`,
-};
+}

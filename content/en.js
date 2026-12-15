@@ -1,17 +1,17 @@
 /* English text of the site. Edit the text between the backticks ` `.
    - <b>...</b> makes text bold. Keep the key on the left unchanged.
-   - index.html only holds the layout; it reads every text from here.
+   - If a key is removed here, the English text is shown.
    - The same keys exist in en.js and es.js. */
 window.CONTENT = window.CONTENT || {};
 window.CONTENT.en = {
 
   // ---- Browser tab title and search description ----
-  'meta.title': `Felipe Jorquera Díaz, digital CV`,
-  'meta.description': `AI engineer building generative AI agents. Santiago, Chile.`,
+  'meta.title': `Felipe Jorquera Díaz · AI Engineer, Generative AI Agents`,
+  'meta.description': `AI engineer at Banco Falabella: generative AI agents on WhatsApp and in-app chat in four countries. 1st place worldwide at the EY AI & Data Challenge 2026. Santiago, Chile.`,
 
   // ---- Sidebar ----
   'side.name': `Felipe Jorquera Díaz`,
-  'side.bio': `AI engineer building the generative AI agents behind Banco Falabella's WhatsApp and in-app chat in four countries. Santiago, Chile.`,
+  'side.bio': `I build the generative AI agents that Banco Falabella customers talk to on WhatsApp and in-app chat, in four countries. Santiago, Chile.`,
   'side.email': `felipejorqueradiaz@gmail.com`,
   'side.download': `Download CV (PDF)`,
 
@@ -19,7 +19,7 @@ window.CONTENT.en = {
   'nav.summary': `Summary`,
   'nav.experience': `Experience`,
   'nav.project': `Featured project`,
-  'nav.awards': `Awards`,
+  'nav.awards': `Awards and recognition`,
   'nav.education': `Education`,
   'nav.skills': `Skills`,
 
@@ -27,12 +27,12 @@ window.CONTENT.en = {
   'title.summary': `Summary`,
   'title.experience': `Experience`,
   'title.project': `Featured project`,
-  'title.awards': `Awards`,
+  'title.awards': `Awards and recognition`,
   'title.education': `Education`,
   'title.skills': `Skills`,
 
   // ---- Summary ----
-  'summary.lead': `AI engineer who designs multi-agent systems with LangGraph, RAG, tool calling and guardrails, ships them as FastAPI services on Google Cloud Run, and decides what goes to production with golden-set benchmarks, tracing and alerting. Earlier, as GenAI Project Leader and Product Owner at Entel, I turned business problems into AI projects and presented results to C-level executives. I work daily with business and engineering teams in Chile, Peru, Colombia and Mexico. MSc in Data Science, University of Chile.`,
+  'summary.lead': `AI engineer. I design multi-agent systems with LangGraph, RAG, tool calling and guardrails, ship them as FastAPI services on Google Cloud Run, and decide what goes to production with golden-set benchmarks, tracing and alerting. Earlier, as GenAI Project Leader and Product Owner at Entel, I turned business problems into AI projects and presented results to C-level executives. Today I work with business and engineering teams in Chile, Peru, Colombia and Mexico. MSc in Data Science, University of Chile.`,
 
   // ---- Experience: Falabella ----
   'fal.company': `Falabella`,
@@ -40,26 +40,26 @@ window.CONTENT.en = {
   'fal.org': `Falabella Hub Digital (Banco Falabella), Santiago`,
   'fal.role': `AI Specialist, Generative AI Agents`,
   'fal.dates': `Oct 2025 → present`,
-  'fal.b1': `Routing agent live for <b>100% of customers</b> in four countries, <b>84% accuracy</b> on a 5,000-utterance golden set. Sends each conversation to static flows, automations or other AI agents.`,
-  'fal.b1b': `Router design: parallel security and prompt-injection checks, a query rewriter, RAG over a routing master on AlloyDB, then an LLM picks the intent. Defined the common contract for integrating AI agents across the company.`,
-  'fal.b2': `Account-statement assistant on WhatsApp: multi-agent system with tool calling over statement and transaction APIs and three RAG sources. <b>NPS 85</b>, <b>87%</b> resolved without a human, p90 from <b>2 min to 40 s</b>.`,
-  'fal.b3': `Agents ship as FastAPI services on Cloud Run with tests and CI/CD. Other agents average <b>NPS +65</b> at 100K+ conversations per month.`,
-  'fal.b3b': `Models and prompts chosen with golden-set benchmarks, real sets from the business and synthetic sets generated with LLMs, compared on cost, latency and accuracy.`,
+  'fal.b1': `Routing agent live for <b>100% of customers</b> in four countries, with <b>80%+ accuracy</b> on a 5,000-utterance golden set. Each conversation is routed to static flows, automations or other AI agents.`,
+  'fal.b1b': `I designed the router: security checks and prompt-injection detection in parallel, a query rewriter, RAG over a routing master in AlloyDB, and an LLM that decides the intent. I defined the common contract for integrating AI agents across the company.`,
+  'fal.b2': `Account-statement assistant on WhatsApp: a multi-agent system with tool calling over the account-statement and transactions APIs, and three RAG sources. <b>NPS 85</b>, <b>87%</b> of conversations resolved without a human, p90 from <b>2 min to 40 s</b>.`,
+  'fal.b3': `Agents ship as FastAPI services on Cloud Run, with tests and CI/CD. The conversational agents average <b>NPS +65</b> and exceed <b>100K conversations per month</b>.`,
+  'fal.b3b': `I choose models and prompts with benchmarks on golden sets, both real ones provided by the business and synthetic ones generated with LLMs, comparing cost, latency and accuracy.`,
   'fal.b4': `ML models for Falabella Seguros Peru: <b>+10% contactability</b>, <b>+4% sales</b>.`,
 
   // ---- Experience: Entel ----
   'ent.company': `Entel`,
   'ent.years': `2022 → 2025`,
   'ent.org': `Entel Empresas (B2B), Santiago`,
-  'ent.r1.title': `Senior Data Scientist`,
+  'ent.r1.title': `Specialist Data Scientist`,
   'ent.r1.dates': `Dec 2022 → Aug 2024`,
-  'ent.r1.text': `Built <b>five ML models</b> in Python and AWS Athena: B2B churn propensity, high-traffic zones, antenna failure, NPS and CSAT prediction. Top Entel 2024–2025.`,
-  'ent.r2.title': `GenAI Project Leader <span class="tag">Promotion</span>`,
+  'ent.r1.text': `Built <b>five ML models</b> in Python and AWS Athena: B2B churn propensity, high-traffic zones, antenna failures, and NPS and CSAT prediction. Top Entel 2024–2025.`,
+  'ent.r2.title': `Senior Data Scientist<span class="tag">Promotion</span>`,
   'ent.r2.dates': `Sep 2024 → Apr 2025`,
-  'ent.r2.text': `Led AI call analytics over <b>100,000+ interactions per month</b>, combining speech-to-text, traditional ML and GenAI. Wrote the prompts, defined use cases, KPIs and roadmap, and presented to C-level executives. The findings changed commercial KPIs and customer-journey design.`,
-  'ent.r3.title': `Product Owner <span class="tag">Promotion</span>`,
+  'ent.r2.text': `Led AI call analytics over <b>100,000+ interactions per month</b>, combining speech-to-text, traditional ML and GenAI. I wrote the prompts, defined use cases, KPIs and roadmap, and presented to C-level executives. The findings changed commercial KPIs and the design of customer journeys.`,
+  'ent.r3.title': `Product Owner, B2B WhatsApp Channel <span class="tag">Promotion</span>`,
   'ent.r3.dates': `Apr → Sep 2025`,
-  'ent.r3.text': `Led the development cell for Entel Empresas' chatbot and WhatsApp channel, from backlog and user stories to the improvement loop, which I rebuilt around customer experience and data.`,
+  'ent.r3.text': `Led the development cell for the Entel Empresas chatbot and WhatsApp channel: backlog, user stories, and the bridge between business and engineering. I rebuilt the continuous-improvement cycle around customer experience and data.`,
 
   // ---- Experience: Itaú ----
   'itau.company': `Itaú`,
@@ -67,41 +67,41 @@ window.CONTENT.en = {
   'itau.org': `Banco Itaú Chile, Santiago`,
   'itau.title': `Business Analyst, Data Science Intern`,
   'itau.dates': `Dec 2021 → Nov 2022`,
-  'itau.text': `Automated KPI delivery on sales variation and conversion with SQL and Excel, wrote user stories for customer-experience action plans, and maintained and recalibrated Python models already in production.`,
+  'itau.text': `Automated the delivery of sales-variation and conversion KPIs with SQL and Excel, wrote user stories for customer-experience improvement plans, and maintained and recalibrated models already in production in Python.`,
 
   // ---- Featured project ----
   'proj.kicker': `EY AI &amp; Data Challenge 2026 · 1st place worldwide`,
   'proj.title': `Reading the River`,
-  'proj.p1': `Estimating three river water-quality parameters in South Africa: total alkalinity, electrical conductivity and dissolved reactive phosphorus. Team TrAIned Different, with Rodrigo Jorquera Díaz. 55,000+ participants from 100+ countries; presented at Snowflake Summit 2026.`,
-  'proj.p2': `River water quality is a memory of what happened upstream days before. Satellite and climate features alone scored 0.34. Adding lagged chemistry from each station took the score to 0.8109, with an XGBoost, LightGBM and CatBoost ensemble, station-grouped validation and SHAP explanations.`,
-  'proj.p3': `Results: R² <b>0.885</b> for alkalinity, <b>0.866</b> for conductivity and <b>0.612</b> for phosphorus, up from a 0.3408 baseline. Built on open data (government in-situ records, Landsat, TerraClimate, CHIRPS, SoilGrids and more) with Snowflake as the feature store. Run on weather forecasts, the same model estimates future river conditions.`,
-  'proj.note': `Phosphorus is the hardest target, because extreme-rainfall events are rare in the training data. We state this as a limitation.`,
-  'proj.cap1': `On stage at Snowflake Summit 2026 in San Francisco, presenting the project.`,
-  'proj.cap2': `EY's announcement of the 2026 winners: Team TrAIned Different, Chile.`,
-  'proj.cap3': `Receiving the prize with the EY team at its Chile office.`,
-  'proj.cap4': `Featured in El Mercurio (May 21, 2026): the first Latin American team to win the challenge.`,
+  'proj.p1': `Estimating three water-quality parameters in South African rivers: total alkalinity, electrical conductivity and dissolved reactive phosphorus. Team TrAIned Different, with Rodrigo Jorquera Díaz. More than 55,000 participants from over 100 countries; presented at Snowflake Summit 2026.`,
+  'proj.p2': `A river's water quality is a memory of what happened upstream days earlier. With satellite and climate variables alone, the score was 0.34. Adding each station's lagged chemistry raised it to 0.8109, using an ensemble of XGBoost, LightGBM and CatBoost, station-grouped validation and SHAP explanations.`,
+  'proj.p3': `Results: R² of <b>0.885</b> for alkalinity, <b>0.866</b> for conductivity and <b>0.612</b> for phosphorus, from a baseline of 0.3408. Built with open data (government in-situ records, Landsat, TerraClimate, CHIRPS, SoilGrids and more) and Snowflake as the feature store. Applied to weather forecasts, the same model estimates future river conditions.`,
+  'proj.note': `Phosphorus is the hardest target, because extreme rainfall events are scarce in the training data. We state it as a limitation.`,
+  'proj.cap1': `On the Snowflake Summit 2026 stage in San Francisco, presenting the project.`,
+  'proj.cap2': `EY's announcement of the 2026 winners: team TrAIned Different, Chile.`,
+  'proj.cap3': `Receiving the award with the EY team at their Chile office.`,
+  'proj.cap4': `Article in El Mercurio (May 21, 2026): the first Latin American team to win the challenge.`,
   'proj.cap5': `Snowflake Summit 2026, San Francisco.`,
 
   // ---- Awards ----
   'aw.ey.year': `2026`,
   'aw.ey.title': `EY AI &amp; Data Challenge`,
   'aw.ey.sub': `1st place worldwide`,
-  'aw.ey.more': `Team TrAIned Different, with Rodrigo Jorquera Díaz. 55,000+ participants from 100+ countries; presented at Snowflake Summit 2026.`,
+  'aw.ey.more': `Water-quality estimation for South African rivers, with team TrAIned Different. First place among more than 55,000 participants from over 100 countries.`,
   'aw.link': `View on LinkedIn`,
   'aw.aws.year': `2025`,
   'aw.aws.title': `AWS All Builders Welcome Grant`,
-  'aw.aws.more': `Selected for AWS's global program for high-potential technologists: mentorship, advanced cloud training and full sponsorship to AWS re:Invent.`,
+  'aw.aws.more': `Selected for AWS's global program for high-potential technologists: mentorship, advanced cloud training and fully sponsored attendance at AWS re:Invent.`,
   'aw.entel.year': `2024–2025`,
   'aw.entel.title': `Top Entel`,
-  'aw.entel.more': `Internal award for top performance and influence, for building five AI models at Entel Empresas (B2B).`,
+  'aw.entel.more': `Internal recognition for outstanding performance and influence, for building five AI models at Entel Empresas (B2B).`,
   'aw.bain.year': `2022`,
   'aw.bain.title': `Bain &amp; Company Strategic Challenge South America`,
   'aw.bain.sub': `Finalist`,
-  'aw.bain.more': `Deforestation prediction in Pará, Brazil, with The Nature Conservancy. Finalist among 200+ Latin American teams; presented at the finals in São Paulo.`,
+  'aw.bain.more': `Deforestation prediction in Pará, Brazil, with The Nature Conservancy. Finalist among more than 200 Latin American teams; presented at the final in São Paulo.`,
   'aw.itau.year': `2021`,
   'aw.itau.title': `Batalla de Datos, Banco Itaú Chile`,
   'aw.itau.sub': `1st place`,
-  'aw.itau.more': `Customer churn prediction from transactional data. One of six finalist teams to present results with a business and management focus.`,
+  'aw.itau.more': `Customer churn prediction from transactional data. One of six finalist teams that presented results with a business and management focus.`,
   'aw.uch.year': `2019–2021`,
   'aw.uch.title': `Outstanding Student`,
   'aw.uch.sub': `Industrial Civil Engineering`,
@@ -147,4 +147,4 @@ window.CONTENT.en = {
   'aria.awards': `Awards`,
   'aria.previous-award': `Previous award`,
   'aria.next-award': `Next award`,
-};
+}
