@@ -1,0 +1,250 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Felipe Jorquera Díaz, digital CV</title>
+  <meta name="description" content="AI engineer building generative AI agents. Santiago, Chile.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+<div class="layout">
+
+  <!-- sidebar -->
+  <aside class="side" aria-label="Profile and sections">
+    <div class="side-inner">
+      <div class="ph side-photo">Your photo</div>
+      <div class="side-id">
+        <h1 class="side-name">Felipe Jorquera Díaz</h1>
+        <p class="side-bio">AI engineer building the generative AI agents behind Banco Falabella's WhatsApp and in-app chat in four countries. Santiago, Chile.</p>
+        <div class="side-contact">
+          <a href="https://www.linkedin.com/in/felipe-jorquera-diaz/">LinkedIn</a>
+          <span>felipejorqueradiaz@gmail.com</span>
+        </div>
+      </div>
+      <nav class="side-nav" aria-label="Sections">
+        <a href="#summary">Summary</a>
+        <a href="#experience">Experience</a>
+        <a href="#project">Featured project</a>
+        <a href="#awards">Awards</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+      </nav>
+      <div class="side-actions">
+        <span class="lang"><span class="is-active">EN</span><span>ES</span></span>
+        <a href="#top">Download CV (PDF)</a>
+      </div>
+    </div>
+  </aside>
+
+  <main id="top" class="main">
+
+    <!-- summary -->
+    <section id="summary" class="section section--first">
+      <h2 class="section-title">Summary</h2>
+      <p class="lead">AI engineer who designs multi-agent systems with LangGraph, RAG, tool calling and guardrails, ships them as FastAPI services on Google Cloud Run, and decides what goes to production with golden-set benchmarks, tracing and alerting. Earlier, as GenAI Project Leader and Product Owner at Entel, I turned business problems into AI projects and presented results to C-level executives. MSc in Data Science, University of Chile.</p>
+    </section>
+
+    <!-- experience -->
+    <section id="experience" class="section">
+      <h2 class="section-title">Experience</h2>
+      <div class="jobs">
+
+        <article class="job">
+          <img class="bg-img" src="assets/img/experience/falabella.jpg" alt="" loading="lazy">
+          <div class="job-spacer" aria-hidden="true"></div>
+          <div class="job-card" style="--brand:#3E8E3A">
+            <div class="job-head"><h3 class="job-company">Falabella</h3><span class="job-years">2025 → present</span></div>
+            <div class="job-org">Falabella Hub Digital (Banco Falabella), Santiago</div>
+            <div class="role">
+              <div class="role-title">AI Specialist, Generative AI Agents</div>
+              <div class="role-dates">Oct 2025 → present</div>
+              <ul>
+                <li>Routing agent live for <b>100% of customers</b> in four countries, <b>84% accuracy</b> on a 5,000-utterance golden set.</li>
+                <li>Account-statement assistant: <b>NPS 85</b>, <b>87%</b> resolved without a human, p90 from <b>2 min to 40 s</b>.</li>
+                <li>Agents ship as FastAPI services on Cloud Run with tests and CI/CD. Other agents average <b>NPS +65</b> at 100K+ conversations per month.</li>
+                <li>ML models for Falabella Seguros Peru: <b>+10% contactability</b>, <b>+4% sales</b>.</li>
+              </ul>
+            </div>
+          </div>
+        </article>
+
+        <article class="job">
+          <img class="bg-img" src="assets/img/experience/entel.jpg" alt="" loading="lazy">
+          <div class="job-spacer" aria-hidden="true"></div>
+          <div class="job-card" style="--brand:#1F4FB4">
+            <div class="job-head"><h3 class="job-company">Entel</h3><span class="job-years">2022 → 2025</span></div>
+            <div class="job-org">Entel Empresas (B2B), Santiago</div>
+            <div class="role">
+              <div class="role-title">Senior Data Scientist</div>
+              <div class="role-dates">Dec 2022 → Aug 2024</div>
+              <p>Built <b>five ML models</b> in Python and AWS Athena. Top Entel 2024–2025.</p>
+            </div>
+            <div class="role">
+              <div class="role-title">GenAI Project Leader <span class="tag">Promotion</span></div>
+              <div class="role-dates">Sep 2024 → Apr 2025</div>
+              <p>Led AI call analytics over <b>100,000+ interactions per month</b>, wrote the prompts and presented to C-level executives.</p>
+            </div>
+            <div class="role">
+              <div class="role-title">Product Owner <span class="tag">Promotion</span></div>
+              <div class="role-dates">Apr → Sep 2025</div>
+              <p>Led the chatbot and WhatsApp development cell, from backlog and user stories to the improvement loop.</p>
+            </div>
+          </div>
+        </article>
+
+        <article class="job">
+          <img class="bg-img" src="assets/img/experience/itau.jpg" alt="" loading="lazy">
+          <div class="job-spacer" aria-hidden="true"></div>
+          <div class="job-card" style="--brand:#EC7000">
+            <div class="job-head"><h3 class="job-company">Itaú</h3><span class="job-years">2021 → 2022</span></div>
+            <div class="job-org">Banco Itaú Chile, Santiago</div>
+            <div class="role">
+              <div class="role-title">Business Analyst, Data Science Intern</div>
+              <div class="role-dates">Dec 2021 → Nov 2022</div>
+              <p>Automated KPI delivery with SQL and Excel, and maintained and recalibrated Python models already in production.</p>
+            </div>
+          </div>
+        </article>
+
+      </div>
+    </section>
+
+    <!-- featured project -->
+    <section id="project" class="project" aria-labelledby="project-heading">
+      <div class="section">
+        <h2 id="project-heading" class="section-title">Featured project</h2>
+      </div>
+      <div class="project-stage">
+        <img class="bg-img bg-img--center" src="assets/img/project/river.jpg" alt="" loading="lazy">
+        <div class="project-card">
+          <div class="project-body">
+            <div class="project-kicker">EY AI &amp; Data Challenge 2026 · 1st place worldwide</div>
+            <h3 class="project-title">Reading the River</h3>
+            <p>Estimating three river water-quality parameters in South Africa: total alkalinity, electrical conductivity and dissolved reactive phosphorus. Team TrAIned Different, with Rodrigo Jorquera Díaz. 55,000+ participants from 100+ countries; presented at Snowflake Summit 2026.</p>
+            <p>River water quality is a memory of what happened upstream days before. Satellite and climate features alone scored 0.34. Adding lagged chemistry from each station took the score to 0.8109, with an XGBoost, LightGBM and CatBoost ensemble, station-grouped validation and SHAP explanations.</p>
+            <p class="project-note">Phosphorus is the hardest target, because extreme-rainfall events are rare in the training data. We state this as a limitation.</p>
+          </div>
+          <ul class="col" aria-label="Project photos">
+            <li class="col-i" tabindex="0"><div class="col-ph"><div class="ph">Photo 1</div></div><p class="col-cap">[Short description of photo 1]</p></li>
+            <li class="col-i" tabindex="0"><div class="col-ph"><div class="ph">Photo 2</div></div><p class="col-cap">[Short description of photo 2]</p></li>
+            <li class="col-i" tabindex="0"><div class="col-ph"><div class="ph">Photo 3</div></div><p class="col-cap">[Short description of photo 3]</p></li>
+            <li class="col-i" tabindex="0"><div class="col-ph"><div class="ph">Photo 4</div></div><p class="col-cap">[Short description of photo 4]</p></li>
+            <li class="col-i" tabindex="0"><div class="col-ph"><div class="ph">Photo 5</div></div><p class="col-cap">[Short description of photo 5]</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- awards -->
+    <section id="awards" class="section section--awards">
+      <h2 class="section-title">Awards</h2>
+      <div class="aw" role="region" aria-label="Awards carousel">
+        <input class="aw-r" type="radio" name="awards" id="aw1" checked aria-label="Award 1">
+        <input class="aw-r" type="radio" name="awards" id="aw2" aria-label="Award 2">
+        <input class="aw-r" type="radio" name="awards" id="aw3" aria-label="Award 3">
+        <input class="aw-r" type="radio" name="awards" id="aw4" aria-label="Award 4">
+        <input class="aw-r" type="radio" name="awards" id="aw5" aria-label="Award 5">
+        <input class="aw-r" type="radio" name="awards" id="aw6" aria-label="Award 6">
+        <div class="aw-view">
+          <ul class="aw-track" aria-label="Awards">
+            <li class="aw-c">
+              <div class="ph">EY Challenge photo</div>
+              <div class="aw-body">
+                <span class="aw-year">2026</span>
+                <h3 class="aw-title">EY AI &amp; Data Challenge</h3>
+                <p class="aw-sub">1st place worldwide</p>
+                <p class="aw-more">Team TrAIned Different, with Rodrigo Jorquera Díaz. 55,000+ participants from 100+ countries; presented at Snowflake Summit 2026.</p>
+                <a class="aw-link" href="https://www.linkedin.com/in/felipe-jorquera-diaz/">View on LinkedIn</a>
+              </div>
+            </li>
+            <li class="aw-c">
+              <div class="ph">AWS grant photo</div>
+              <div class="aw-body">
+                <span class="aw-year">2025</span>
+                <h3 class="aw-title">AWS All Builders Welcome Grant</h3>
+                <p class="aw-more">[One line on what the grant covered]</p>
+                <a class="aw-link" href="https://www.linkedin.com/in/felipe-jorquera-diaz/">View on LinkedIn</a>
+              </div>
+            </li>
+            <li class="aw-c">
+              <div class="ph">Top Entel photo</div>
+              <div class="aw-body">
+                <span class="aw-year">2024–2025</span>
+                <h3 class="aw-title">Top Entel</h3>
+                <p class="aw-more">[One line on why you were recognized]</p>
+                <a class="aw-link" href="https://www.linkedin.com/in/felipe-jorquera-diaz/">View on LinkedIn</a>
+              </div>
+            </li>
+            <li class="aw-c">
+              <div class="ph">Bain challenge photo</div>
+              <div class="aw-body">
+                <span class="aw-year">2022</span>
+                <h3 class="aw-title">Bain &amp; Company Strategic Challenge South America</h3>
+                <p class="aw-sub">Finalist</p>
+                <p class="aw-more">[One line on the case and your team]</p>
+                <a class="aw-link" href="https://www.linkedin.com/in/felipe-jorquera-diaz/">View on LinkedIn</a>
+              </div>
+            </li>
+            <li class="aw-c">
+              <div class="ph">Batalla de Datos photo</div>
+              <div class="aw-body">
+                <span class="aw-year">2021</span>
+                <h3 class="aw-title">Batalla de Datos, Banco Itaú Chile</h3>
+                <p class="aw-sub">1st place</p>
+                <p class="aw-more">[One line on the challenge and your solution]</p>
+                <a class="aw-link" href="https://www.linkedin.com/in/felipe-jorquera-diaz/">View on LinkedIn</a>
+              </div>
+            </li>
+            <li class="aw-c">
+              <div class="ph">Outstanding Student photo</div>
+              <div class="aw-body">
+                <span class="aw-year">2019–2021</span>
+                <h3 class="aw-title">Outstanding Student</h3>
+                <p class="aw-sub">Industrial Civil Engineering</p>
+                <p class="aw-more">University of Chile.</p>
+                <a class="aw-link" href="https://www.linkedin.com/in/felipe-jorquera-diaz/">View on LinkedIn</a>
+              </div>
+            </li>
+          </ul>
+        </div>
+        <div class="aw-n aw-n1"><label class="aw-btn" for="aw6" aria-label="Previous award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></label><label class="aw-btn" for="aw2" aria-label="Next award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></label></div>
+        <div class="aw-n aw-n2"><label class="aw-btn" for="aw1" aria-label="Previous award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></label><label class="aw-btn" for="aw3" aria-label="Next award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></label></div>
+        <div class="aw-n aw-n3"><label class="aw-btn" for="aw2" aria-label="Previous award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></label><label class="aw-btn" for="aw4" aria-label="Next award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></label></div>
+        <div class="aw-n aw-n4"><label class="aw-btn" for="aw3" aria-label="Previous award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></label><label class="aw-btn" for="aw5" aria-label="Next award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></label></div>
+        <div class="aw-n aw-n5"><label class="aw-btn" for="aw4" aria-label="Previous award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></label><label class="aw-btn" for="aw6" aria-label="Next award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></label></div>
+        <div class="aw-n aw-n6"><label class="aw-btn" for="aw5" aria-label="Previous award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></label><label class="aw-btn" for="aw1" aria-label="Next award"><svg aria-hidden="true" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M9 18l6-6-6-6"/></svg></label></div>
+      </div>
+    </section>
+
+    <!-- education -->
+    <section id="education" class="section">
+      <h2 class="section-title">Education</h2>
+      <ul class="edu">
+        <li><b>Master of Data Science</b>, University of Chile, 2023–2025, highest distinction. Thesis: predictive maintenance of transmission equipment at telecom antenna sites.</li>
+        <li><b>Industrial Civil Engineering</b>, University of Chile, 2017–2022, highest distinction.</li>
+        <li>Artificial Intelligence and Customer Experience, Universidad Adolfo Ibáñez, May 2025.</li>
+        <li>McKinsey Forward Program, June 2025.</li>
+      </ul>
+    </section>
+
+    <!-- skills -->
+    <section id="skills" class="section section--last">
+      <h2 class="section-title">Skills</h2>
+      <dl class="skills">
+        <div><dt>GenAI</dt><dd>LangGraph, LangChain, multi-agent systems, RAG, vector search, tool calling, guardrails, golden-set evaluation</dd></div>
+        <div><dt>Models</dt><dd>GPT on Azure AI Foundry, Vertex AI</dd></div>
+        <div><dt>Code</dt><dd>Python (FastAPI, async, testing), R, SQL</dd></div>
+        <div><dt>ML</dt><dd>XGBoost, LightGBM, CatBoost, scikit-learn, SHAP, Optuna</dd></div>
+        <div><dt>Cloud</dt><dd>GCP (Cloud Run, Vertex AI, BigQuery, AlloyDB), Azure AI Foundry, AWS, Snowflake, Docker, CI/CD</dd></div>
+        <div><dt>Languages</dt><dd>Spanish (native), English (advanced)</dd></div>
+      </dl>
+    </section>
+
+  </main>
+</div>
+</body>
+</html>
